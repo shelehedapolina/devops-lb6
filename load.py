@@ -7,7 +7,7 @@ import urllib.request
 
 URL = "http://localhost:5000"
 # 60% звичайних запитів, 20% повільних, 20% з можливою помилкою
-PATHS = ["/"] * 6 + ["/slow"] * 2 + ["/error"] * 2
+PATHS = ["/"] * 2 + ["/slow"] * 2 + ["/error"] * 6
 
 def worker(stop_at, stats, lock):
     while time.time() < stop_at:
